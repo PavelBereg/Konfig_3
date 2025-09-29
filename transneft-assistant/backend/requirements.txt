@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+pydantic
+python-docx
+sentence-transformers
+faiss-cpu
+scikit-learn
+numpy
+scipy
+transformers
+accelerate
+loguru
